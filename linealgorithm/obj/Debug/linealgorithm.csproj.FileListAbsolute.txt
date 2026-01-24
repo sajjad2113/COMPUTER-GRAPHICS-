@@ -1,0 +1,10 @@
+C:\Users\gc\source\repos\linealgorithm\linealgorithm\bin\Debug\linealgorithm.exe.config
+C:\Users\gc\source\repos\linealgorithm\linealgorithm\bin\Debug\linealgorithm.exe
+C:\Users\gc\source\repos\linealgorithm\linealgorithm\bin\Debug\linealgorithm.pdb
+C:\Users\gc\source\repos\linealgorithm\linealgorithm\obj\Debug\linealgorithm.csproj.AssemblyReference.cache
+C:\Users\gc\source\repos\linealgorithm\linealgorithm\obj\Debug\linealgorithm.Form1.resources
+C:\Users\gc\source\repos\linealgorithm\linealgorithm\obj\Debug\linealgorithm.Properties.Resources.resources
+C:\Users\gc\source\repos\linealgorithm\linealgorithm\obj\Debug\linealgorithm.csproj.GenerateResource.cache
+C:\Users\gc\source\repos\linealgorithm\linealgorithm\obj\Debug\linealgorithm.csproj.CoreCompileInputs.cache
+C:\Users\gc\source\repos\linealgorithm\linealgorithm\obj\Debug\linealgorithm.exe
+C:\Users\gc\source\repos\linealgorithm\linealgorithm\obj\Debug\linealgorithm.pdb
